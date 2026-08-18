@@ -1,0 +1,4 @@
+-Arduino Nano (45x18 mm)
+-HC-SR04  (45x20 mm)
+-SSD1306 (26x26 mm)
+-2 Push-Buttons 
